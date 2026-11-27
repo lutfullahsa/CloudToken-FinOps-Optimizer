@@ -1,0 +1,9 @@
+{
+  "SELECT_STAR": "'SELECT *' detected on table {table}. Selecting only necessary columns can reduce costs.",
+  "MISSING_PARTITION_FILTER": "Table {table} is partitioned but no partition filter was found in the query. Filtering by {column} will reduce scan costs.",
+  "UNNECESSARY_CROSS_JOIN": "Potentially unnecessary CROSS JOIN detected, which can drastically increase processing costs.",
+  "REDUNDANT_CTE": "Unused or redundant CTE (Common Table Expression) detected in the query.",
+  "OVERKILL_LLM_MODEL": "{old_model} is overkill for this task. Switching to {new_model} could save approximately {saved_usd} USD.",
+  "SEMANTIC_CACHE_HIT": "A similar request was previously answered; using a semantic cache is recommended."
+}
+

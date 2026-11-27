@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+sqlalchemy[asyncio]>=2.0.0
+asyncpg
+pydantic-settings
+sqlglot
+pandas
+pytest
+pytest-asyncio
+httpx
+streamlit

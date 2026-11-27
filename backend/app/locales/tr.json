@@ -1,0 +1,26 @@
+{
+  "SELECT_STAR": {
+    "title": "Gereksiz SELECT * Kullanımı",
+    "description": "{table} tablosunda 'SELECT *' kullanımı tespit edildi. Sadece gerekli sütunları seçerek maliyeti düşürebilirsiniz."
+  },
+  "MISSING_PARTITION_FILTER": {
+    "title": "Eksik Bölüm (Partition) Filtresi",
+    "description": "{table} tablosu bölümlenmiş (partitioned) bir tablo ancak sorguda bölüm filtresi bulunmuyor. {column} sütunu üzerinden filtreleme yapmak tarama maliyetini azaltacaktır."
+  },
+  "UNNECESSARY_CROSS_JOIN": {
+    "title": "Gereksiz CROSS JOIN Maliyeti",
+    "description": "Sorguda potansiyel olarak gereksiz CROSS JOIN tespit edildi, bu durum işlem maliyetini aşırı artırabilir."
+  },
+  "REDUNDANT_CTE": {
+    "title": "Kullanılmayan CTE Bloğu",
+    "description": "Sorguda kullanılmayan veya gereksiz CTE (Common Table Expression) yapısı bulundu."
+  },
+  "OVERKILL_LLM_MODEL": {
+    "title": "Yüksek Maliyetli LLM Model Seçimi",
+    "description": "{old_model} modeli bu görev için gereğinden fazla güçlü. {new_model} modeline geçerek yaklaşık {saved_usd} USD tasarruf edebilirsiniz."
+  },
+  "SEMANTIC_CACHE_HIT": {
+    "title": "Semantik Önbellek Fırsatı",
+    "description": "Benzer bir istek daha önce yanıtlandığı için semantik önbellek (semantic cache) kullanımı önerilir."
+  }
+}
