@@ -3,7 +3,7 @@
 [![Python](https://shields.io)](#)
 [![Docker](https://shields.io)](#)
 
-🎥 **75s Live Walkthrough (Loom Demo):** `[Add Loom Link Here]`
+🎥 **75s Live Walkthrough (Loom Demo):** `[https://www.loom.com/share/ae19c899840c4ab1994d0f93486d6cfd]`
 
 **Cloud spend optimization for SQL workloads and LLM applications.**
 
